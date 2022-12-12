@@ -41,13 +41,24 @@
   const p01_girl      = svg01.contentDocument.querySelector("#path01-girl");
   const p01_megaphone = svg01.contentDocument.querySelector("#path01-megaphone");
 
-  anime({
-    targets: [p00_girl, p00_megaphone, p01_girl, p01_megaphone],
+  var obj = [p00_girl, p00_megaphone];
+  console.log(obj);
+  var animation = anime.timeline({
+    targets: obj,
     strokeDashoffset: [1, 0],
     easing: 'easeInOutQuad',
-    duration: 2000,
-  });
+    duration: 1000,
+  })
+  .add({
+    targets: p00_megaphone,
+    'fill-opacity': [0, 1],
+    easing: 'easeInOutQuad',
+    duration: 1000,
+  }, '+=700');
+  console.log("opacity animation done");
+
   }
+
   
   console.log("ready to check loaded objects");
   checkIfObjectsLoaded();

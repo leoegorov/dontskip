@@ -14,16 +14,22 @@
   while listening music together
 
   <h3 class="demo-title">Megaphone</h3>
+  <object id="drawing00" type="image/svg+xml" data="00-drawing.svg"></object>
   <object id="drawing01" type="image/svg+xml" data="01-drawing.svg" onload="blinkie()"></object>
-
+  
   <script> 
   function blinkie() {
+ 
+  const svg00         = document.querySelector("#drawing00");
+  const p00_girl      = svg00.contentDocument.querySelector("#path00-girl");
+  const p00_megaphone = svg00.contentDocument.querySelector("#path00-megaphone");
 
-  const svg01  = document.querySelector("#drawing01")
-  const path01 = svg01.contentDocument.querySelector("#path19260")
+  const svg01  = document.querySelector("#drawing01");
+  const p01_girl      = svg01.contentDocument.querySelector("#path01-girl");
+  const p01_megaphone = svg01.contentDocument.querySelector("#path01-megaphone");
 
   anime({
-    targets: path01,
+    targets: [p00_girl, p00_megaphone, p01_girl, p01_megaphone],
     strokeDashoffset: [1, 0],
     easing: 'easeInOutQuad',
     duration: 2000,

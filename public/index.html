@@ -15,9 +15,22 @@
 
   <h3 class="demo-title">Megaphone</h3>
   <object id="drawing00" type="image/svg+xml" data="00-drawing.svg"></object>
-  <object id="drawing01" type="image/svg+xml" data="01-drawing.svg" onload="blinkie()"></object>
+  <object id="drawing01" type="image/svg+xml" data="01-drawing.svg"></object>
   
-  <script> 
+  <script>
+  
+  function checkIfObjectsLoaded() {
+  const objs = document.getElementsByTagName("object");
+  let objsLeft = objs.length;
+  for (const obj of objs) {
+    obj.addEventListener('load', () => {
+    objsLeft--;
+    console.log(objsLeft + " objects left");
+    if (objsLeft === 0) blinkie();
+  });
+  }
+  }
+
   function blinkie() {
  
   const svg00         = document.querySelector("#drawing00");
@@ -35,6 +48,11 @@
     duration: 2000,
   });
   }
+  
+  console.log("ready to check loaded objects");
+  checkIfObjectsLoaded();
+  
+
   </script>
 </body>
 </html>

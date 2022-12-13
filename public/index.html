@@ -36,6 +36,13 @@
   const svg00         = document.querySelector("#drawing00");
   const p00_girl      = svg00.contentDocument.querySelector("#path00-girl");
   const p00_megaphone = svg00.contentDocument.querySelector("#path00-megaphone");
+  //svg00.style.fillOpacity = 0;
+  //p00_megaphone.style.opacity= 0;
+  //p00_megaphone.style.fillOpacity = 0;
+  //svg.style.opacity = 1
+  //      for (const element of path) {
+  //        element.style.opacity = 0
+  //      }
 
   const svg01  = document.querySelector("#drawing01");
   const p01_girl      = svg01.contentDocument.querySelector("#path01-girl");
@@ -54,7 +61,7 @@
     'fill-opacity': [0, 1],
     easing: 'easeInOutQuad',
     duration: 1000,
-  }, '+=700');
+  }, '+=200');
   console.log("opacity animation done");
 
   }

@@ -36,20 +36,21 @@
   const svg00         = document.querySelector("#drawing00");
   const p00_girl      = svg00.contentDocument.querySelector("#path00-girl");
   const p00_megaphone = svg00.contentDocument.querySelector("#path00-megaphone");
+  const p00_angle     = svg00.contentDocument.querySelector("#path00-angle");
+  const p00_x         = svg00.contentDocument.querySelector("#path00-x");
+  //const p00_y         = svg00.contentDocument.querySelector("#path00-y");
 
   //const p01_megaphone_2 = svg01.contentDocument.querySelector("
 
-  const svg01  = document.querySelector("#drawing01");
-  const p01_girl      = svg01.contentDocument.querySelector("#path01-girl");
-  const p01_megaphone = svg01.contentDocument.querySelector("#path01-megaphone");
-  const p01_angle     = svg01.contentDocument.querySelector("#path01-angle");
-  const p01_x         = svg01.contentDocument.querySelector("#path01-x");
-  const p01_y         = svg01.contentDocument.querySelector("#path01-y");
+  //const svg01  = document.querySelector("#drawing01");
+  //const p01_girl      = svg01.contentDocument.querySelector("#path01-girl");
+  //const p01_megaphone = svg01.contentDocument.querySelector("#path01-megaphone");
 
-  console.log(p01_angle);
-  var angle_change = anime.path(p01_angle);
-  var x_change = anime.path(p01_x);
-  var y_change = anime.path(p01_y);
+  //console.log(p00_angle);
+  var angle_change = anime.path(p00_angle);
+  var x_change = anime.path(p00_x);
+  console.log(x_change);
+  //var y_change = anime.path(p00_y);
 
   var obj   = [p00_girl, p00_megaphone];
   //console.log(obj);
@@ -71,7 +72,7 @@
     targets: p00_megaphone,
     rotate: angle_change('angle'),
     translateX: x_change('x'),
-    translateY: y_change('y'),
+    //translateY: y_change('y'),
     easing: 'linear',
     duration: 500,
   })

@@ -36,6 +36,10 @@
     }
   }
 
+  function getPathsFromObject(obj) {
+    return obj.contentDocument.querySelectorAll('.line');
+  }
+
   function getMotionPathFromObj(path, obj){
     //todo : automate motion path loading 
   }
@@ -45,17 +49,17 @@
   function animatePath00() {
  
   const svg00                = document.querySelector("#drawing00");
-  const p00_girl_body        = svg00.contentDocument.querySelector("#path00-girl-body");
-  const p00_girl_face        = svg00.contentDocument.querySelector("#path00-girl-face");
-  const p00_girl_hand        = svg00.contentDocument.querySelector("#path00-girl-hand");
-  const p00_girl_ear        = svg00.contentDocument.querySelector("#path00-girl-ear");
-  const p00_girl_hair        = svg00.contentDocument.querySelector("#path00-girl-hair");
-  const p00_girl_glasses     = svg00.contentDocument.querySelector("#path00-girl-glasses");
-  const p00_megaphone        = svg00.contentDocument.querySelector("#path00-megaphone");
+  //const p00_girl_body        = svg00.contentDocument.querySelector("#path00-girl-body");
+  //const p00_girl_face        = svg00.contentDocument.querySelector("#path00-girl-face");
+  //const p00_girl_hand        = svg00.contentDocument.querySelector("#path00-girl-hand");
+  //const p00_girl_ear        = svg00.contentDocument.querySelector("#path00-girl-ear");
+  //const p00_girl_hair        = svg00.contentDocument.querySelector("#path00-girl-hair");
+  //const p00_girl_glasses     = svg00.contentDocument.querySelector("#path00-girl-glasses");
+  //const p00_megaphone        = svg00.contentDocument.querySelector("#path00-megaphone");
   const p00_megaphone_motion = svg00.contentDocument.querySelector("#path00-megaphone-motion");
 
-  var obj   = [p00_girl_body, p00_girl_face, p00_girl_hand, p00_girl_ear, p00_girl_hair, p00_girl_glasses, p00_megaphone];
-  //console.log(p00_girl_hand);
+  var obj   = getPathsFromObject(svg00);
+  //console.log(obj);
   var animate_p00_megaphone_motion = anime.path(p00_megaphone_motion);
 
   var animation = anime.timeline({
@@ -82,6 +86,10 @@
   }, '-=1000');
 
   console.log("megaphone animation done");
+  
+  //console.log("querySelectorAll: ");
+  //var objList = getPathsFromObject(svg00);
+  //console.log(objList);
   }
  
   // LIST ALL ANIMATIONS

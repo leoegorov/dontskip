@@ -14,24 +14,32 @@
   while listening music together
 
   <h3 class="demo-title">Megaphone</h3>
+
+  <!-- SVG OBJECT DECLARATIONS -->
   <object id="drawing00" type="image/svg+xml" data="00-drawing.svg"></object>
-  <object id="drawing01" type="image/svg+xml" data="01-drawing.svg"></object>
   
   <script>
-  
+
+  // HELPER FUNCTIONS
   function checkIfObjectsLoaded() {
-  const objs = document.getElementsByTagName("object");
-  let objsLeft = objs.length;
-  for (const obj of objs) {
-    obj.addEventListener('load', () => {
-    objsLeft--;
-    console.log(objsLeft + " objects left");
-    if (objsLeft === 0) blinkie();
-  });
-  }
+    const objs = document.getElementsByTagName("object");
+    let objsLeft = objs.length;
+    for (const obj of objs) {
+      obj.addEventListener('load', () => {
+        objsLeft--;
+        console.log(objsLeft + " objects left");
+        if (objsLeft === 0) startAnimation();
+      });
+    }
   }
 
-  function blinkie() {
+  function getMotionPathFromObj(path, obj){
+    //todo : automate motion path loading 
+  }
+
+
+  // ANIMATION DEFINITIONS
+  function animatePath00() {
  
   const svg00                = document.querySelector("#drawing00");
   const p00_girl             = svg00.contentDocument.querySelector("#path00-girl");
@@ -66,15 +74,15 @@
 
   console.log("megaphone animation done");
   }
-  
-  function getPathFromThisPathOfThatObj(path, obj){
-    //todo 
+ 
+  // LIST ALL ANIMATIONS
+  function startAnimation() {
+    animatePath00();
   }
 
-  
+  // MAIN THREAD
   console.log("ready to check loaded objects");
   checkIfObjectsLoaded();
-  
 
   </script>
 </body>

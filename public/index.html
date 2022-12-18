@@ -42,12 +42,18 @@
   function animatePath00() {
  
   const svg00                = document.querySelector("#drawing00");
-  const p00_girl             = svg00.contentDocument.querySelector("#path00-girl");
+  const p00_girl_body        = svg00.contentDocument.querySelector("#path00-girl-body");
+  const p00_girl_face        = svg00.contentDocument.querySelector("#path00-girl-face");
+  const p00_girl_hand        = svg00.contentDocument.querySelector("#path00-girl-hand");
+  const p00_girl_ear        = svg00.contentDocument.querySelector("#path00-girl-ear");
+  const p00_girl_hair        = svg00.contentDocument.querySelector("#path00-girl-hair");
+  const p00_girl_glasses     = svg00.contentDocument.querySelector("#path00-girl-glasses");
   const p00_megaphone        = svg00.contentDocument.querySelector("#path00-megaphone");
   const p00_megaphone_motion = svg00.contentDocument.querySelector("#path00-megaphone-motion");
 
+  var obj   = [p00_girl_body, p00_girl_face, p00_girl_hand, p00_girl_ear, p00_girl_hair, p00_girl_glasses, p00_megaphone];
+  //console.log(p00_girl_hand);
   var animate_p00_megaphone_motion = anime.path(p00_megaphone_motion);
-  var obj   = [p00_girl, p00_megaphone];
 
   var animation = anime.timeline({
   })
@@ -58,7 +64,7 @@
     duration: 1000,
   })
   .add({
-    targets: p00_megaphone,
+    targets: obj, p00_megaphone,
     'fill-opacity': [0, 1],
     easing: 'easeInOutQuad',
     duration: 1000,
@@ -70,7 +76,7 @@
     translateY: animate_p00_megaphone_motion('y'),
     easing: 'linear',
     duration: 500,
-  }, '-=800');
+  }, '-=1000');
 
   console.log("megaphone animation done");
   }

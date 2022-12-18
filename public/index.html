@@ -33,27 +33,14 @@
 
   function blinkie() {
  
-  const svg00         = document.querySelector("#drawing00");
-  const p00_girl      = svg00.contentDocument.querySelector("#path00-girl");
-  const p00_megaphone = svg00.contentDocument.querySelector("#path00-megaphone");
-  const p00_angle     = svg00.contentDocument.querySelector("#path00-angle");
-  const p00_x         = svg00.contentDocument.querySelector("#path00-x");
-  //const p00_y         = svg00.contentDocument.querySelector("#path00-y");
+  const svg00                = document.querySelector("#drawing00");
+  const p00_girl             = svg00.contentDocument.querySelector("#path00-girl");
+  const p00_megaphone        = svg00.contentDocument.querySelector("#path00-megaphone");
+  const p00_megaphone_motion = svg00.contentDocument.querySelector("#path00-megaphone-motion");
 
-  //const p01_megaphone_2 = svg01.contentDocument.querySelector("
-
-  //const svg01  = document.querySelector("#drawing01");
-  //const p01_girl      = svg01.contentDocument.querySelector("#path01-girl");
-  //const p01_megaphone = svg01.contentDocument.querySelector("#path01-megaphone");
-
-  //console.log(p00_angle);
-  var angle_change = anime.path(p00_angle);
-  var x_change = anime.path(p00_x);
-  console.log(x_change);
-  //var y_change = anime.path(p00_y);
-
+  var animate_p00_megaphone_motion = anime.path(p00_megaphone_motion);
   var obj   = [p00_girl, p00_megaphone];
-  //console.log(obj);
+
   var animation = anime.timeline({
   })
   .add({
@@ -67,23 +54,21 @@
     'fill-opacity': [0, 1],
     easing: 'easeInOutQuad',
     duration: 1000,
-  })
+  }, '-=300')
   .add({
     targets: p00_megaphone,
-    rotate: angle_change('angle'),
-    translateX: x_change('x'),
-    //translateY: y_change('y'),
+    rotate: animate_p00_megaphone_motion('angle'),
+    translateX: animate_p00_megaphone_motion('x'),
+    translateY: animate_p00_megaphone_motion('y'),
     easing: 'linear',
     duration: 500,
-  })
-  
-  ;
-  console.log("opacity animation done");
+  }, '-=800');
 
+  console.log("megaphone animation done");
   }
   
   function getPathFromThisPathOfThatObj(path, obj){
-    //const 
+    //todo 
   }
 
   

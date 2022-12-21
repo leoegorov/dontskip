@@ -56,9 +56,8 @@
   const p00_megaphone_motion = svg00.contentDocument.querySelector("#path00-megaphone-motion");
 
   var obj   = getPathsFromObject(svg00);
-
-  console.log("object loaded: " + svg00);
-  console.dirxml(svg00.contentDocument);
+  console.log("animating object:");
+  console.log({obj});
 
   var animate_p00_megaphone_motion = anime.path(p00_megaphone_motion);
 

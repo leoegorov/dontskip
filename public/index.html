@@ -19,9 +19,10 @@
   <h3 class="demo-title">Megaphone</h3>
 
   <!-- SVG OBJECT DECLARATIONS -->
-  <object id="drawing00" type="image/svg+xml" data="00-drawing.svg"></object>
+  <object id="drawing00" class="drawing" type="image/svg+xml" data="00-drawing.svg"></object>
+  <p style="margin-bottom:20cm;">blank space</p>
   <h2>Worst DJ ever</h2>
-  <object id="drawing01" type="image/svg+xml" data="01-drawing.svg"></object>
+  <object id="drawing01" class="drawing" type="image/svg+xml" data="01-drawing.svg"></object>
   
   <script>
 
@@ -125,6 +126,16 @@
     animatePath00();
     animatePath01();
   }
+
+  // INTERSECTION OBSERVER 1
+  let options1 = {
+  root: document.querySelector('.drawing'),
+  rootMargin: '50px',
+  threshold: 1.0
+  }
+
+  let observer1 = new IntersectionObserver(callback, options1);
+  function callback() {}
 
   // MAIN THREAD
   console.log("ready to check loaded objects");

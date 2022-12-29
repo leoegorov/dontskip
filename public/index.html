@@ -127,15 +127,28 @@
     animatePath01();
   }
 
-  // INTERSECTION OBSERVER 1
-  let options1 = {
-  root: document.querySelector('.drawing'),
-  rootMargin: '50px',
-  threshold: 1.0
+  // INTERSECTION OBSERVER
+  const options = {
+  //  root: null,
+    rootMargin: '50px 0px',
+    threshold: 0.8
+  };
+  
+  const intersectionCallback = (entries, observer) => {
+    entries.forEach(entry => {
+      // you can find out easily if target is intersecting by inspecting `isIntersecting` property
+      if (entry.isIntersecting) {
+        console.log("Hey, I'm intersecting: ")
+        console.log(entry);
+      }
+    });
   }
 
-  let observer1 = new IntersectionObserver(callback, options1);
-  function callback() {}
+  const watched = document.getElementById('drawing01');
+  const observer = new IntersectionObserver(intersectionCallback, options);
+  
+  observer.observe(watched);
+  
 
   // MAIN THREAD
   console.log("ready to check loaded objects");

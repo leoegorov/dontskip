@@ -122,32 +122,41 @@
   }
  
   // LIST ALL ANIMATIONS
-  function startAnimation() {
-    animatePath00();
-    animatePath01();
-  }
 
+  function startAnimation() {
   // INTERSECTION OBSERVER
   const options = {
   //  root: null,
     rootMargin: '50px 0px',
     threshold: 0.8
   };
-  
   const intersectionCallback = (entries, observer) => {
     entries.forEach(entry => {
-      // you can find out easily if target is intersecting by inspecting `isIntersecting` property
       if (entry.isIntersecting) {
-        console.log("Hey, I'm intersecting: ")
+        console.log("Hey, I'm intersecting: ");
         console.log(entry);
+        startAnimationWith(entry);
       }
     });
   }
-
-  const watched = document.getElementById('drawing01');
+  const watched = document.getElementsByClassName('drawing');
   const observer = new IntersectionObserver(intersectionCallback, options);
+  const svg00                = document.querySelector("#drawing00");
+  observer.observe(svg00);
+  const svg01                = document.querySelector("#drawing01");
+  observer.observe(svg01);
+  }
+
+  function startAnimationWith(drawing) {
+    objName = drawing.target.id;
+    console.log("drawing: ");
+    console.log(objName);
+    if      (objName == "drawing00") {console.log("right"); animatePath00();}
+    else if (objName == "drawing01") {animatePath01();}
+  }
+
   
-  observer.observe(watched);
+  
   
 
   // MAIN THREAD

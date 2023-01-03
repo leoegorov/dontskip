@@ -64,7 +64,7 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
   }
 
   function getPathsFromObject(obj) {
-    return obj.contentDocument.querySelectorAll('.line');
+    return Array.from(obj.contentDocument.querySelectorAll('.line'));
   }
 
   function getMotionPathFromObj(path, obj){
@@ -80,11 +80,14 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
   
   // ids (use with special animations like motion)
   const p00_megaphone        = svg00.contentDocument.querySelector("#path00-megaphone");
+  const p00_girl_body        = svg00.contentDocument.querySelector("#path00-girl-body");
   const p00_megaphone_motion = svg00.contentDocument.querySelector("#path00-megaphone-motion");
 
   var obj   = getPathsFromObject(svg00);
+  //var obj   = [p00_megaphone, p00_girl_body];
   console.log("animating object:");
   console.log({obj});
+  
 
   var animate_p00_megaphone_motion = anime.path(p00_megaphone_motion);
 
@@ -98,7 +101,7 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
   })
   .add({
     targets: obj,
-    'fill-opacity': [0, 1],
+    fillOpacity: '1',
     easing: 'easeInOutQuad',
     duration: 1000,
   }, '-=300')
@@ -138,7 +141,7 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
   })
   .add({
     targets: obj,
-    'fill-opacity': [0, 1],
+    fillOpacity: 1,
     easing: 'easeInOutQuad',
     duration: 1000,
   }, '-=300');

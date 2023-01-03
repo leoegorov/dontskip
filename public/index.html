@@ -145,13 +145,15 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
     easing: 'easeInOutQuad',
     duration: 1000,
   }, '-=300');
-
   }
  
+  // INTERSECTION OBSERVER
+
   // LIST ALL ANIMATIONS
+  const svg00                = document.querySelector("#drawing00");
+  const svg01                = document.querySelector("#drawing01");
 
   function startAnimation() {
-  // INTERSECTION OBSERVER
   const options = {
   //  root: null,
     rootMargin: "0% 10000% 0% 0%",
@@ -163,14 +165,13 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
         console.log("Hey, I'm intersecting: ");
         console.log(entry);
         startAnimationWith(entry);
+        observer.unobserve(entry.target);
       }
     });
   }
-  const watched = document.getElementsByClassName('drawing');
+
   const observer = new IntersectionObserver(intersectionCallback, options);
-  const svg00                = document.querySelector("#drawing00");
   observer.observe(svg00);
-  const svg01                = document.querySelector("#drawing01");
   observer.observe(svg01);
   }
 
@@ -178,7 +179,7 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
     objName = drawing.target.id;
     console.log("drawing: ");
     console.log(objName);
-    if      (objName == "drawing00") {console.log("right"); animatePath00();}
+    if      (objName == "drawing00") {animatePath00(); }
     else if (objName == "drawing01") {animatePath01();}
   }
 

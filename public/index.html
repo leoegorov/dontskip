@@ -31,28 +31,43 @@
   <object id="drawing01" class="drawing" type="image/svg+xml" data="01-drawing.svg" style="width=10%"></object>
   </div>
 
-Think of music as a delicious meal in a fancy restaurant. You take time to go there, the chef takes their time to prepare the meal, you are enjoying your meal and not hurrying yourself and so on. Same goes for music. If you are not exactly looking at a vine clip (tiktok, looking at you gen z) that is the counterpart of a fast food restaurant, there is absolutely no sense in showing a song "on the fly". Oh and don't get me started on this lousy phone speaker experience...<br>
+  <div id="container02" class="container">
+  <p id="description02" class="description">
+  Think of music as a delicious meal in a fancy restaurant. You take time to go there, the chef takes their time to prepare the meal, you are enjoying your meal and not hurrying yourself and so on.
+  </p>
+  </div>
 
-Just make sure to follow this checklist to spare everyone from having a bad time:<br>
+  <div id="container03" class="container">
+  <p id="description03" class="description">
+  Same goes for music. If you are not exactly looking at a vine clip (tiktok, looking at you gen z) that is the counterpart of a fast food restaurant, there is absolutely no sense in showing a song "on the fly". Oh and don't get me started on this lousy phone speaker experience...
+  </p>
+  </div>
 
-  <p style="margin-bottom:2cm;">blank space</p>
-  <h2>Worst DJ ever</h2>
 
-<ul>
-  <li> okay to skip tracks while listening alone</li>
-  <li> okay to jump between tracks while listening alone</li>
-  <li> not okay to skip tracks while listening together</li>
-  <li> not okay to jump between tracks while listening together</li>
-  <li> use queues instead of wildly jumping between tracks</li>
-  <li> if you are low on time you shouldn't force your audience onto an awkwardly hectic selection of video clips that isn't even the thing you wanted to show them. Bookmark or add the thing you want them to enjoy to a playlist and save it for the next opportunity</li>
-  <li> ask before jumping</li>
-  <li> even if you are pretty sure nobody will suffer ask before jumping to reduce possible future casualties</li>
-</ul>
+  <div id="container04" class="container">
+  <p id="description04" class="description">
+  Just make sure to follow this checklist to spare everyone from having a bad time:<br>
+  </p>
+  <ul>
+    <li> okay to skip tracks while listening alone</li>
+    <li> okay to jump between tracks while listening alone</li>
+    <li> not okay to skip tracks while listening together</li>
+    <li> not okay to jump between tracks while listening together</li>
+    <li> use queues instead of wildly jumping between tracks</li>
+    <li> if you are low on time you shouldn't force your audience onto an awkwardly hectic selection of video clips that isn't even the thing you wanted to show them. Bookmark or add the thing you want them to enjoy to a playlist and save it for the next opportunity</li>
+    <li> ask before jumping</li>
+    <li> even if you are pretty sure nobody will suffer ask before jumping to reduce possible future casualties</li>
+  </ul>
+  </div>
 
+  <div id="container05" class="container">
+  <p id="description05" class="description">
 Remember: If something sounds too bad to be true, you're commiting a crime<br>
+  </p>
+  </div>
 
-======================<br>
-SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
+  <hr>
+  SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND
   
   <script>
 
@@ -167,11 +182,128 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
   }, '-=300');
   }
  
+  
+  function animatePath02() {
+  // classes (with all objects)
+  // const svg01                = document.querySelector("#drawing01");
+  
+  // ids (use with special animations like motion)
+  const txt   = document.getElementById("description02")
+  // const obj   = getPathsFromObject(svg01);
+
+  console.log("animating object: ");
+  console.log({txt});
+  // console.log({obj});
+
+  var animation = anime.timeline({
+  })
+  .add({
+    targets: txt, 
+    opacity: [0, 1],
+    easing: 'easeInOutQuad',
+    duration: 400,
+  });
+  }
+
+  function animatePath03() {
+  // classes (with all objects)
+  // const svg01                = document.querySelector("#drawing01");
+  
+  // ids (use with special animations like motion)
+  const txt   = document.getElementById("description03")
+  // const obj   = getPathsFromObject(svg01);
+
+  console.log("animating object: ");
+  console.log({txt});
+  // console.log({obj});
+
+  var animation = anime.timeline({
+  })
+  .add({
+    targets: txt, 
+    opacity: [0, 1],
+    easing: 'easeInOutQuad',
+    duration: 400,
+  });
+  }
+
+  function animatePath03() {
+  // classes (with all objects)
+  // const svg01                = document.querySelector("#drawing01");
+  
+  // ids (use with special animations like motion)
+  const txt   = document.getElementById("description03")
+  // const obj   = getPathsFromObject(svg01);
+
+  console.log("animating object: ");
+  console.log({txt});
+  // console.log({obj});
+
+  var animation = anime.timeline({
+  })
+  .add({
+    targets: txt, 
+    opacity: [0, 1],
+    easing: 'easeInOutQuad',
+    duration: 400,
+  });
+  }
+
+  function animatePath04() {
+  // classes (with all objects)
+  // const svg01                = document.querySelector("#drawing01");
+  
+  // ids (use with special animations like motion)
+  const txt   = document.getElementById("description04")
+  // const obj   = getPathsFromObject(svg01);
+
+  console.log("animating object: ");
+  console.log({txt});
+  // console.log({obj});
+
+  var animation = anime.timeline({
+  })
+  .add({
+    targets: txt, 
+    opacity: [0, 1],
+    easing: 'easeInOutQuad',
+    duration: 400,
+  });
+  }
+
+  function animatePath05() {
+  // classes (with all objects)
+  // const svg01                = document.querySelector("#drawing01");
+  
+  // ids (use with special animations like motion)
+  const txt   = document.getElementById("description05")
+  // const obj   = getPathsFromObject(svg01);
+
+  console.log("animating object: ");
+  console.log({txt});
+  // console.log({obj});
+
+  var animation = anime.timeline({
+  })
+  .add({
+    targets: txt, 
+    opacity: [0, 1],
+    easing: 'easeInOutQuad',
+    duration: 400,
+  });
+  }
+
+
+
   // INTERSECTION OBSERVER
 
   // LIST ALL ANIMATIONS
   const svg00                = document.querySelector("#drawing00");
   const svg01                = document.querySelector("#drawing01");
+  const container02          = document.querySelector("#container02");
+  const container03          = document.querySelector("#container03");
+  const container04          = document.querySelector("#container04");
+  const container05          = document.querySelector("#container05");
 
   function startAnimation() {
   const options = {
@@ -193,14 +325,22 @@ SHARE ON SOCIAL MEDIA BUTTONS + EMAIL A FRIEND<br>
   const observer = new IntersectionObserver(intersectionCallback, options);
   observer.observe(svg00);
   observer.observe(svg01);
+  observer.observe(container02);
+  observer.observe(container03);
+  observer.observe(container04);
+  observer.observe(container05);
   }
 
   function startAnimationWith(drawing) {
     objName = drawing.target.id;
     console.log("drawing: ");
     console.log(objName);
-    if      (objName == "drawing00") {animatePath00(); }
-    else if (objName == "drawing01") {animatePath01();}
+    if      (objName == "drawing00")   {animatePath00(); }
+    else if (objName == "drawing01")   {animatePath01();}
+    else if (objName == "container02") {animatePath02();}
+    else if (objName == "container03") {animatePath03();}
+    else if (objName == "container04") {animatePath04();}
+    else if (objName == "container05") {animatePath05();}
   }
 
   

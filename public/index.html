@@ -35,6 +35,7 @@
   <p id="description02" class="description">
   Think of music as a delicious meal in a fancy restaurant. You take time to go there, the chef takes their time to prepare the meal, you are enjoying your meal and not hurrying yourself and so on.
   </p>
+  <object id="drawing02" class="drawing" type="image/svg+xml" data="02-drawing.svg" style="width=10%"></object>
   </div>
 
   <div id="container03" class="container">
@@ -42,7 +43,6 @@
   Same goes for music. If you are not exactly looking at a vine clip (tiktok, looking at you gen z) that is the counterpart of a fast food restaurant, there is absolutely no sense in showing a song "on the fly". Oh and don't get me started on this lousy phone speaker experience...
   </p>
   </div>
-
 
   <div id="container04" class="container">
   <p id="description04" class="description">
@@ -186,14 +186,15 @@ Remember: If something sounds too bad to be true, you're commiting a crime<br>
   function animatePath02() {
   // classes (with all objects)
   // const svg01                = document.querySelector("#drawing01");
+  const svg02                = document.querySelector("#drawing02");
   
   // ids (use with special animations like motion)
   const txt   = document.getElementById("description02")
-  // const obj   = getPathsFromObject(svg01);
+  const obj   = getPathsFromObject(svg02);
 
   console.log("animating object: ");
   console.log({txt});
-  // console.log({obj});
+  console.log({obj});
 
   var animation = anime.timeline({
   })
@@ -202,29 +203,19 @@ Remember: If something sounds too bad to be true, you're commiting a crime<br>
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  });
-  }
-
-  function animatePath03() {
-  // classes (with all objects)
-  // const svg01                = document.querySelector("#drawing01");
-  
-  // ids (use with special animations like motion)
-  const txt   = document.getElementById("description03")
-  // const obj   = getPathsFromObject(svg01);
-
-  console.log("animating object: ");
-  console.log({txt});
-  // console.log({obj});
-
-  var animation = anime.timeline({
   })
   .add({
-    targets: txt, 
-    opacity: [0, 1],
+    targets: obj,
+    strokeDashoffset: [1, 0],
     easing: 'easeInOutQuad',
-    duration: 400,
-  });
+    duration: 1000,
+  })
+  .add({
+    targets: obj,
+    fillOpacity: 1,
+    easing: 'easeInOutQuad',
+    duration: 1000,
+  }, '-=300');
   }
 
   function animatePath03() {
@@ -302,7 +293,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime<br>
   // LIST ALL ANIMATIONS
   const svg00                = document.querySelector("#drawing00");
   const svg01                = document.querySelector("#drawing01");
-  const container02          = document.querySelector("#container02");
+  const svg02                = document.querySelector("#drawing02");
   const container03          = document.querySelector("#container03");
   const container04          = document.querySelector("#container04");
   const container05          = document.querySelector("#container05");
@@ -327,7 +318,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime<br>
   const observer = new IntersectionObserver(intersectionCallback, options);
   observer.observe(svg00);
   observer.observe(svg01);
-  observer.observe(container02);
+  observer.observe(svg02);
   observer.observe(container03);
   observer.observe(container04);
   observer.observe(container05);
@@ -339,7 +330,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime<br>
     console.log(objName);
     if      (objName == "drawing00")   {animatePath00(); }
     else if (objName == "drawing01")   {animatePath01();}
-    else if (objName == "container02") {animatePath02();}
+    else if (objName == "drawing02")   {animatePath02();}
     else if (objName == "container03") {animatePath03();}
     else if (objName == "container04") {animatePath04();}
     else if (objName == "container05") {animatePath05();}

@@ -48,6 +48,7 @@
   <p id="description04" class="description">
   Just make sure to follow this checklist to spare everyone from having a bad time:<br>
   </p>
+  <object id="drawing03" class="drawing" type="image/svg+xml" data="03-drawing.svg" style="width=10%"></object>
   <ul id="description04a">
     <li> okay to skip tracks while listening alone</li>
     <li> okay to jump between tracks while listening alone</li>
@@ -245,16 +246,17 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   function animatePath04() {
   // classes (with all objects)
   // const svg01                = document.querySelector("#drawing01");
+  const svg03                = document.querySelector("#drawing03");
   
   // ids (use with special animations like motion)
   const txt   = document.getElementById("description04");
   const lis   = document.getElementById("description04a");
-  // const obj   = getPathsFromObject(svg01);
-
+  const obj   = getPathsFromObject(svg03);
+  
   console.log("animating objects: ");
   console.log({txt});
   console.log({lis});
-  // console.log({obj});
+  console.log({obj});
 
   var animation = anime.timeline({
   })
@@ -263,7 +265,19 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  });
+  })
+  .add({
+    targets: obj,
+    strokeDashoffset: [1, 0],
+    easing: 'easeInOutQuad',
+    duration: 1000,
+  })
+  .add({
+    targets: obj,
+    fillOpacity: 1,
+    easing: 'easeInOutQuad',
+    duration: 1000,
+  }, '-=300');
   }
 
   function animatePath05() {
@@ -296,6 +310,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   const svg00                = document.querySelector("#drawing00");
   const svg01                = document.querySelector("#drawing01");
   const svg02                = document.querySelector("#drawing02");
+  //const svg03                = document.querySelector("#drawing03");
   const container03          = document.querySelector("#container03");
   const container04          = document.querySelector("#container04");
   const container05          = document.querySelector("#container05");
@@ -321,6 +336,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   observer.observe(svg00);
   observer.observe(svg01);
   observer.observe(svg02);
+  //observer.observe(svg03);
   observer.observe(container03);
   observer.observe(container04);
   observer.observe(container05);
@@ -333,6 +349,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
     if      (objName == "drawing00")   {animatePath00(); }
     else if (objName == "drawing01")   {animatePath01();}
     else if (objName == "drawing02")   {animatePath02();}
+    //else if (objName == "drawing03")   {animatePath03();}
     else if (objName == "container03") {animatePath03();}
     else if (objName == "container04") {animatePath04();}
     else if (objName == "container05") {animatePath05();}

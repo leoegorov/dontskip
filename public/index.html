@@ -48,8 +48,10 @@
   <p id="description04" class="description">
   Just make sure to follow this checklist to spare everyone from having a bad time:<br>
   </p>
-  <object id="drawing03" class="drawing" type="image/svg+xml" data="03-drawing.svg" style="width=10%"></object>
-  <ul id="description04a">
+  <object id="drawing04" class="drawing" type="image/svg+xml" data="04-drawing.svg" style="width=10%"></object>
+  </div>
+
+  <ul id="container05" class="container">
     <li> okay to skip tracks while listening alone</li>
     <li> okay to jump between tracks while listening alone</li>
     <li> not okay to skip tracks while listening together</li>
@@ -59,10 +61,7 @@
     <li> ask before jumping between songs</li>
     <li> even if you are pretty sure nobody will suffer ask before jumping to reduce possible future casualties</li>
   </ul>
-  </div>
-
-  <div id="container05" class="container">
-  <p id="description05" class="description">
+  <p>
 Remember: If something sounds too bad to be true, you're commiting a crime to the ears of your surroundings<br>
   </p>
   </div>
@@ -283,12 +282,12 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   function animatePath04() {
   // classes (with all objects)
   // const svg01                = document.querySelector("#drawing01");
-  const svg03                = document.querySelector("#drawing03");
+  const svg04                = document.querySelector("#drawing04");
   
   // ids (use with special animations like motion)
   const txt   = document.getElementById("description04");
   const lis   = document.getElementById("description04a");
-  const obj   = getPathsFromObject(svg03);
+  const obj   = getPathsFromObject(svg04);
   
   console.log("animating objects: ");
   console.log({txt});
@@ -334,6 +333,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   // ids (use with special animations like motion)
   const txt   = document.getElementById("description05")
   // const obj   = getPathsFromObject(svg01);
+  // const lis   = document.getElementById("description05");
 
   console.log("animating object: ");
   console.log({txt});
@@ -357,7 +357,7 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   const svg00                = document.querySelector("#drawing00");
   const svg01                = document.querySelector("#drawing01");
   const svg02                = document.querySelector("#drawing02");
-  //const svg03                = document.querySelector("#drawing03");
+  const svg03                = document.querySelector("#drawing03");
   const container03          = document.querySelector("#container03");
   const container04          = document.querySelector("#container04");
   const container05          = document.querySelector("#container05");

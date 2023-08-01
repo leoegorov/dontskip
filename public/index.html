@@ -19,7 +19,7 @@
 
   <div id="container00" class="container">
   <p id="description00" class="description">
-  Have you ever been woken up from a beautiful dream by a loud sharp unpleasant noise?
+  Have you ever been woken up from a (beautiful) dream by a loud sharp unpleasant noise?
   </p>
   <object id="drawing00" class="drawing" type="image/svg+xml" data="00-drawing.svg"></object>
   </div>
@@ -118,20 +118,11 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   var animation = anime.timeline({
   })
   .add({
-      targets: 'body',
-      //backgroundColor: '#fcba03', // Change the background color
-      backgroundColor: '#ffd86e', // Change the background color
-      // backgroundColor: '#ffc875', // Change the background color
-      // backgroundColor: '#fc9862', // Change the background color
-      easing: 'linear', // Use a linear animation
-      duration: 500, // The animation will last for 2 seconds
-    })
-  .add({
     targets: txt, 
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  }, 0)
+  })
   .add({
     targets: obj, 
     strokeDashoffset: [1, 0],
@@ -175,21 +166,11 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   var animation = anime.timeline({
   })
   .add({
-      targets: 'body',
-      // backgroundColor: '#fcba03', // Change the background color
-      // backgroundColor: '#ffd86e', // Change the background color
-      // backgroundColor: '#ffc875', // Change the background color
-      backgroundColor: '#e0fc62', // Change the background color
-      // backgroundColor: '#fc9862', // Change the background color
-      easing: 'linear', // Use a linear animation
-      duration: 500, // The animation will last for 2 seconds
-    })
-  .add({
     targets: txt, 
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  }, 0)
+  })
   .add({
     targets: obj,
     strokeDashoffset: [1, 0],
@@ -221,20 +202,11 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   var animation = anime.timeline({
   })
   .add({
-      targets: 'body',
-      // backgroundColor: '#fcba03', // Change the background color
-      // backgroundColor: '#ffd86e', // Change the background color
-      // backgroundColor: '#e0fc62', // Change the background color
-      // backgroundColor: '#fc9862', // Change the background color
-      easing: 'linear', // Use a linear animation
-      duration: 500, // The animation will last for 2 seconds
-    })
-  .add({
     targets: txt, 
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  }, 0)
+  })
   .add({
     targets: obj,
     strokeDashoffset: [1, 0],
@@ -264,20 +236,11 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   var animation = anime.timeline({
   })
   .add({
-      targets: 'body',
-      // backgroundColor: '#fcba03', // Change the background color
-      // backgroundColor: '#ffd86e', // Change the background color
-      // backgroundColor: '#ffc875', // Change the background color
-      backgroundColor: '#fc9862', // Change the background color
-      easing: 'linear', // Use a linear animation
-      duration: 500, // The animation will last for 2 seconds
-    })
-  .add({
     targets: txt, 
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  }, 0);
+  });
   }
 
   function animatePath04() {
@@ -298,21 +261,11 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
   var animation = anime.timeline({
   })
   .add({
-      targets: 'body',
-      // backgroundColor: '#fcba03', // Change the background color
-      // backgroundColor: '#ffd86e', // Change the background color
-      // backgroundColor: '#ffc875', // Change the background color
-      // backgroundColor: '#f786ad', // Change the background color
-      backgroundColor: '#ffffff', // Change the background color
-      easing: 'linear', // Use a linear animation
-      duration: 500, // The animation will last for 2 seconds
-    })
-  .add({
     targets: [txt, lis], 
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  }, 0)
+  })
   .add({
     targets: obj,
     strokeDashoffset: [1, 0],

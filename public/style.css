@@ -1,6 +1,9 @@
 body {
     max-width: 34em;
     margin: 0 auto;  /* centers the layout */
+    font-size: 18px;
+    font-family: system-ui, sans-serif;
+    line-height: 1.4;
 }
 
 path {

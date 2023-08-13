@@ -326,15 +326,15 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
 
   function animatePath05() {
   // classes (with all objects)
-  // const svg01                = document.querySelector("#drawing01");
+  const svg03                = document.querySelector("#drawing03");
   
   // ids (use with special animations like motion)
   const txt   = document.getElementById("description05")
-  // const obj   = getPathsFromObject(svg01);
+  const obj   = getPathsFromObject(svg03);
 
   console.log("animating object: ");
   console.log({txt});
-  // console.log({obj});
+  console.log({obj});
 
   var animation = anime.timeline({
   })
@@ -343,7 +343,19 @@ Remember: If something sounds too bad to be true, you're commiting a crime to th
     opacity: [0, 1],
     easing: 'easeInOutQuad',
     duration: 400,
-  });
+  })
+  .add({
+    targets: obj,
+    strokeDashoffset: [1, 0],
+    easing: 'easeInOutQuad',
+    duration: 1000,
+  })
+  .add({
+    targets: obj,
+    fillOpacity: 1,
+    easing: 'easeInOutQuad',
+    duration: 1000,
+  }, '-=300');
   }
 
 

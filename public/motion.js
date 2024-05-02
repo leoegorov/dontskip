@@ -46,11 +46,11 @@ var animation = anime.timeline({
 .add({
     targets: 'body',
     //backgroundColor: '#fcba03', // Change the background color
-    backgroundColor: '#ffd86e', // Change the background color
+    // backgroundColor: '#ffd86e', // Change the background color
     // backgroundColor: '#ffc875', // Change the background color
     // backgroundColor: '#fc9862', // Change the background color
-    easing: 'linear', // Use a linear animation
-    duration: 500, // The animation will last for 2 seconds
+    // easing: 'linear', // Use a linear animation
+    // duration: 500, // The animation will last for 2 seconds
   })
 .add({
   targets: txt, 
@@ -105,10 +105,10 @@ var animation = anime.timeline({
     // backgroundColor: '#fcba03', // Change the background color
     // backgroundColor: '#ffd86e', // Change the background color
     // backgroundColor: '#ffc875', // Change the background color
-    backgroundColor: '#e0fc62', // Change the background color
+    // backgroundColor: '#e0fc62', // Change the background color
     // backgroundColor: '#fc9862', // Change the background color
-    easing: 'linear', // Use a linear animation
-    duration: 500, // The animation will last for 2 seconds
+    // easing: 'linear', // Use a linear animation
+    // duration: 500, // The animation will last for 2 seconds
   })
 .add({
   targets: txt, 
@@ -120,13 +120,13 @@ var animation = anime.timeline({
   targets: obj,
   strokeDashoffset: [1, 0],
   easing: 'easeInOutQuad',
-  duration: 1000,
+  duration: 1200,
 })
 .add({
   targets: obj,
   fillOpacity: 1,
   easing: 'easeInOutQuad',
-  duration: 1000,
+  duration: 1800,
 }, '-=300');
 }
 

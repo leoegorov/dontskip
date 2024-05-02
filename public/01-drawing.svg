@@ -32,7 +32,7 @@
      inkscape:window-x="0"
      inkscape:window-y="38"
      inkscape:window-maximized="0"
-     inkscape:current-layer="group-03" />
+     inkscape:current-layer="svg1" />
   <defs
      id="defs1">
     <linearGradient
@@ -170,13 +170,13 @@
      pathLength="1" />
   <path
      id="path02"
-     style="display:inline;font-variation-settings:normal;vector-effect:none;fill:url(#linearGradient18);fill-opacity:0;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+     style="display:inline;font-variation-settings:normal;vector-effect:none;fill:url(#linearGradient17);fill-opacity:0;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
      d="m 49.18377,0.6440527 -9.225794,0.971001 -8.497672,31.5629313 6.312276,-0.728638 3.884517,-10.925431 5.584156,-0.728638 3.885033,11.654069 7.04091,-0.971 z m -3.399276,8.740035 1.214396,7.0409143 h -4.959847 l 1.074813,-6.5551553 z"
      pathLength="1"
      class="line" />
   <path
      id="path03"
-     style="display:inline;font-variation-settings:normal;vector-effect:none;fill:url(#linearGradient18);fill-opacity:0;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
+     style="display:inline;font-variation-settings:normal;vector-effect:none;fill:url(#linearGradient16);fill-opacity:0;stroke:#000000;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:1;stroke-dashoffset:1;stroke-opacity:1;-inkscape-stroke:none;stop-color:#000000"
      d="m 67.152186,0.1329737 c -2.2546,0.016004 -4.90324,0.313474 -8.01399,0.996321 l 2.67064,31.0771733 c 0,0 19.66632,-0.970946 19.18074,-10.682552 -0.48558,-9.711608 -0.97151,-13.3537073 -0.97151,-13.3537073 0,0 -0.69106,-8.123659 -12.86588,-8.037235 z m 0.52606,6.023921 c 5.54187,0.124234 5.54178,5.6554693 5.54178,5.6554693 0,0 0.24288,4.613029 0.24288,8.497673 0,3.884642 -7.76955,5.341276 -7.76955,5.341276 L 63.994236,6.7134497 c 1.44157,-0.417295 2.65774,-0.579561 3.68401,-0.556555 z"
      pathLength="1"
      class="line" />

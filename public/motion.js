@@ -155,12 +155,12 @@ var animation = anime.timeline({
     easing: 'linear', // Use a linear animation
     duration: 500, // The animation will last for 2 seconds
   })
-.add({
-  targets: txt, 
-  opacity: [0, 1],
-  easing: 'easeInOutQuad',
-  duration: 400,
-}, 0)
+// .add({
+  // targets: txt, 
+  // opacity: [0, 1],
+  /// easing: 'easeInOutQuad',
+  // duration: 400,
+// }, 0)
 .add({
   targets: obj,
   strokeDashoffset: [1, 0],

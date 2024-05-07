@@ -331,8 +331,8 @@ function startAnimationWith(drawing) {
   objName = drawing.target.id;
   console.log("drawing: ");
   console.log(objName);
-  if      (objName == "drawing00")   {animatePath00(); }
-  else if (objName == "drawing01")   {animatePath01();}
+  // if      (objName == "drawing00")   {animatePath01(); }
+  if (objName == "drawing01")   {animatePath01();}
   else if (objName == "drawing02")   {animatePath02();}
   //else if (objName == "drawing03")   {animatePath03();}
   else if (objName == "container03") {animatePath03();}
